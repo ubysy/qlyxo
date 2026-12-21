@@ -584,10 +584,13 @@ const Backend = {
     if (error) throw new Error(error.message || 'Ошибка отправки кода');
     return true;
   },
-  async verifyOtp(email, token) {
-    const { data, error } = await sb.auth.verifyOtp({ email, token, type: 'email' });
-    if (error) throw new Error(error.message || 'Неверный код');
-    return data;
+    async verifyOtp(email, token) {
+    let res = await sb.auth.verifyOtp({ email, token, type: 'email' });
+    if (res.error) {
+      res = await sb.auth.verifyOtp({ email, token, type: 'signup' });
+    }
+    if (res.error) throw new Error(res.error.message || 'Неверный код');
+    return res.data;
   },
   async getProfile(userId) {
     const { data, error } = await sb.from('profiles').select('*').eq('id', userId).single();
