@@ -731,7 +731,7 @@ const Auth = {
     const code = Array.from(inputs).map(i => i.value).join('');
     const errEl = document.getElementById('otpError');
     errEl.textContent = '';
-    if (code.length !== 6) { errEl.textContent = t('fillAll'); return; }
+    if (code.length !== 8) { errEl.textContent = t('fillAll'); return; }
     try {
       const { user } = await Backend.verifyOtp(State.otpEmail, code);
       let profile = await Backend.getProfile(user.id);
