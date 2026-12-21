@@ -426,17 +426,17 @@ input:focus,textarea:focus{border-color:var(--accent)}
       <div class="form-group"><label>Имя</label><input type="text" id="regName" placeholder="Ваше имя" maxlength="32"></div>
       <div class="form-group"><label>Юзернейм (@username)</label><input type="text" id="regUsername" placeholder="@username" maxlength="20" autocomplete="username"><div class="hint">Уникальный идентификатор, по которому вас найдут другие</div></div>
       <div class="form-group"><label>Email</label><input type="email" id="regEmail" placeholder="example@mail.com" autocomplete="email"><div class="hint">На этот адрес придёт код подтверждения</div></div>
-      <div class="captcha-box"><span class="captcha-text" id="captchaText"></span><input type="text" id="captchaInput" placeholder="Введите код" maxlength="5"></div>
+      <div class="captcha-box"><span class="captcha-text" id="captchaText"></span><input type="text" id="captchaInput" placeholder="Введите код" maxlength="8"></div>
       <div class="form-group"><div class="error" id="regError"></div></div>
       <button class="btn btn-primary" onclick="Auth.sendOtp()">Отправить код</button>
       <div class="auth-footer">Уже есть аккаунт? <a onclick="Auth.switchTab('login')">Войти</a></div>
     </div>
     <div id="otpForm" class="hidden">
-      <p style="text-align:center;margin-bottom:8px;color:var(--tx-2);font-size:14px">Введите 6-значный код, отправленный на</p>
+      <p style="text-align:center;margin-bottom:8px;color:var(--tx-2);font-size:14px">Введите 8-значный код, отправленный на</p>
       <p style="text-align:center;margin-bottom:20px;font-weight:600" id="otpDestination"></p>
-      <div class="otp-inputs" id="otpInputs">
-        <input type="text" maxlength="1" data-index="0"><input type="text" maxlength="1" data-index="1"><input type="text" maxlength="1" data-index="2">
-        <input type="text" maxlength="1" data-index="3"><input type="text" maxlength="1" data-index="4"><input type="text" maxlength="1" data-index="5">
+            <div class="otp-inputs" id="otpInputs">
+        <input type="text" maxlength="1" data-index="0"><input type="text" maxlength="1" data-index="1"><input type="text" maxlength="1" data-index="2"><input type="text" maxlength="1" data-index="3">
+        <input type="text" maxlength="1" data-index="4"><input type="text" maxlength="1" data-index="5"><input type="text" maxlength="1" data-index="6"><input type="text" maxlength="1" data-index="7">
       </div>
       <div class="form-group"><div class="error" id="otpError"></div></div>
       <button class="btn btn-primary" onclick="Auth.verifyOTP()">Подтвердить</button>
