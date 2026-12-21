@@ -28,7 +28,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 ::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.25)}
 .hidden{display:none !important}
 
-/* ============ AUTH ============ */
 .auth{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#0e1621 0%,#17212b 100%);z-index:1000;padding:20px}
 .auth-card{background:var(--bg-sidebar);border-radius:16px;padding:36px;width:min(420px,100%);max-height:92vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.6);animation:authIn .3s}
 @keyframes authIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
@@ -69,10 +68,8 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .loader{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-/* ============ APP LAYOUT ============ */
 .app{display:grid;grid-template-columns:420px 1fr;height:100vh;overflow:hidden;background:var(--bg)}
 
-/* ============ SIDEBAR (CHAT LIST) ============ */
 .sidebar{background:var(--bg-sidebar);display:flex;flex-direction:column;overflow:hidden;border-right:1px solid var(--border);position:relative}
 .sidebar-header{padding:8px 12px;height:56px;display:flex;align-items:center;gap:8px;flex-shrink:0}
 .menu-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--tx-muted);transition:all .15s;flex-shrink:0}
@@ -120,7 +117,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 
 .empty-list{padding:40px 20px;text-align:center;color:var(--tx-muted);font-size:14px}
 
-/* ============ CHAT AREA ============ */
 .chat-area{display:flex;flex-direction:column;overflow:hidden;background:var(--bg);position:relative}
 .chat-header{padding:8px 16px;height:56px;display:flex;align-items:center;gap:12px;background:var(--bg-header);border-bottom:1px solid var(--border);flex-shrink:0}
 .chat-header .avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:600;color:#fff;flex-shrink:0;cursor:pointer;overflow:hidden}
@@ -139,9 +135,7 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .pinned-bar .text{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--tx-muted)}
 .pinned-bar .close{color:var(--tx-muted);flex-shrink:0;font-size:18px}
 
-.messages{flex:1;overflow-y:auto;padding:8px 0;display:flex;flex-direction:column;background-color:var(--bg);background-image:
-  radial-gradient(circle at 20% 30%,rgba(82,136,193,.03) 0%,transparent 50%),
-  radial-gradient(circle at 80% 70%,rgba(235,69,158,.02) 0%,transparent 50%)}
+.messages{flex:1;overflow-y:auto;padding:8px 0;display:flex;flex-direction:column;background-color:var(--bg);background-image:radial-gradient(circle at 20% 30%,rgba(82,136,193,.03) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(235,69,158,.02) 0%,transparent 50%)}
 .date-sep{display:flex;align-items:center;justify-content:center;margin:16px auto 8px;padding:0 16px}
 .date-sep span{background:rgba(23,33,43,.8);color:var(--tx-muted);padding:4px 12px;border-radius:16px;font-size:13px;font-weight:500;backdrop-filter:blur(8px)}
 
@@ -152,10 +146,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .message .bubble{max-width:65%;padding:7px 11px 7px 11px;position:relative;word-wrap:break-word;border-radius:12px}
 .message.out .bubble{background:var(--bg-msg-out);color:#fff;border-bottom-right-radius:4px}
 .message.in .bubble{background:var(--bg-msg-in);color:var(--tx);border-bottom-left-radius:4px}
-.message.out .bubble.tail{border-bottom-right-radius:4px}
-.message.in .bubble.tail{border-bottom-left-radius:4px}
-.message .bubble .tail-in{position:absolute;bottom:0;left:-8px;width:8px;height:13px;fill:var(--bg-msg-in)}
-.message .bubble .tail-out{position:absolute;bottom:0;right:-8px;width:8px;height:13px;fill:var(--bg-msg-out)}
 .message .author{font-size:13px;font-weight:600;color:var(--accent);cursor:pointer;margin-bottom:2px}
 .message .author:hover{text-decoration:underline}
 .message .author .star{color:var(--yellow);font-size:11px;margin-left:3px}
@@ -233,7 +223,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .empty-chat h3{font-size:20px;margin-bottom:8px;color:var(--tx)}
 .empty-chat p{font-size:14px;max-width:400px}
 
-/* ============ DRAWER (LEFT MENU) ============ */
 .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:100;opacity:0;pointer-events:none;transition:opacity .2s;backdrop-filter:blur(2px)}
 .drawer-overlay.show{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;left:0;bottom:0;width:320px;background:var(--bg-menu);z-index:101;transform:translateX(-100%);transition:transform .25s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:var(--shadow-lg)}
@@ -254,7 +243,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .drawer-item.danger{color:var(--red)}
 .drawer-item.danger svg{color:var(--red)}
 
-/* ============ RIGHT PANEL (PROFILE/SETTINGS) ============ */
 .right-panel{position:fixed;top:0;right:0;bottom:0;width:420px;background:var(--bg-sidebar);z-index:90;transform:translateX(100%);transition:transform .25s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:var(--shadow-lg);border-left:1px solid var(--border)}
 .right-panel.show{transform:translateX(0)}
 .right-panel-header{padding:12px 16px;height:56px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--border);flex-shrink:0}
@@ -278,7 +266,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .info-row .label{color:var(--tx-muted);margin-bottom:4px;font-size:13px}
 .info-row .value{color:var(--tx)}
 
-/* ============ MODAL ============ */
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:grid;place-items:center;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s;padding:20px;backdrop-filter:blur(4px)}
 .modal.show{opacity:1;pointer-events:auto}
 .modal-content{background:var(--bg-modal);border-radius:12px;padding:24px;width:min(520px,100%);max-height:90vh;overflow-y:auto;animation:modalIn .25s;border:1px solid var(--border)}
@@ -292,7 +279,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
 .modal-actions .btn{width:auto;min-width:110px}
 
-/* ============ TOAST ============ */
 .toast-container{position:fixed;top:16px;right:16px;z-index:300;display:flex;flex-direction:column;gap:8px;pointer-events:none;max-width:calc(100vw - 32px)}
 .toast{background:var(--bg-modal);border-left:4px solid var(--accent);border-radius:var(--radius);padding:12px 16px;min-width:260px;box-shadow:var(--shadow-lg);animation:toastIn .25s;pointer-events:auto;border:1px solid var(--border)}
 .toast.success{border-left-color:var(--green)}
@@ -302,7 +288,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .toast .message{font-size:13px;color:var(--tx-muted)}
 @keyframes toastIn{from{transform:translateX(120%);opacity:0}to{transform:translateX(0);opacity:1}}
 
-/* ============ CALL ============ */
 .call-overlay{position:fixed;inset:0;background:var(--bg);z-index:400;display:none;flex-direction:column}
 .call-overlay.show{display:flex;animation:fadeIn .3s}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -342,7 +327,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .incoming-call-card .actions .accept{background:var(--green)}
 .incoming-call-card .actions .decline{background:var(--red)}
 
-/* ============ CONTEXT MENU ============ */
 .ctx-menu{position:fixed;background:var(--bg-modal);border-radius:var(--radius);padding:6px 0;min-width:200px;box-shadow:var(--shadow-lg);z-index:250;display:none;border:1px solid var(--border);max-height:80vh;overflow-y:auto}
 .ctx-menu.show{display:block;animation:ctxIn .12s}
 @keyframes ctxIn{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:none}}
@@ -352,7 +336,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .ctx-menu button.danger:hover{background:rgba(229,57,53,.1)}
 .ctx-menu .sep{height:1px;background:var(--divider);margin:4px 0}
 
-/* ============ PREMIUM ============ */
 .premium-hero{background:linear-gradient(135deg,var(--accent),var(--pink));border-radius:var(--radius);padding:24px;margin-bottom:20px;color:#fff;text-align:center;position:relative;overflow:hidden}
 .premium-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.2) 0%,transparent 50%)}
 .premium-hero .icon{font-size:48px;margin-bottom:8px;position:relative}
@@ -372,7 +355,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .theme-option .name{font-size:13px;font-weight:600}
 .theme-option .locked{font-size:11px;color:var(--tx-muted);margin-top:2px}
 
-/* ============ SETTINGS ============ */
 .settings-layout{display:grid;grid-template-columns:200px 1fr;gap:20px;min-height:400px}
 .settings-tabs{display:flex;flex-direction:column;gap:3px}
 .settings-tabs button{padding:11px 14px;border-radius:var(--radius-sm);font-size:14px;font-weight:500;color:var(--tx-muted);text-align:left;display:flex;align-items:center;gap:10px;transition:all .15s}
@@ -398,7 +380,6 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
 .profile-edit .avatar-large img{width:100%;height:100%;object-fit:cover}
 .profile-edit .avatar-large:hover::after{content:"📷";position:absolute;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;font-size:24px}
 
-/* ============ RESPONSIVE ============ */
 @media (max-width:900px){
   .app{grid-template-columns:1fr}
   .sidebar{position:fixed;inset:0;z-index:50;transform:translateX(0)}
@@ -576,6 +557,10 @@ input::placeholder,textarea::placeholder{color:var(--tx-muted)}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
       <span class="label">Change Theme</span>
     </div>
+    <div class="drawer-item" onclick="Notifications.requestPermission();UI.toggleDrawer()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      <span class="label">Enable Notifications</span>
+    </div>
     <div class="drawer-divider"></div>
     <div class="drawer-item danger" onclick="Auth.logout()">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
@@ -676,8 +661,8 @@ const Utils={
 };
 
 const T={
-  ru:{chats:'Чаты',search:'Поиск',newChat:'Новый чат',selectChat:'Выберите чат',startChat:'Выберите чат',startChatDesc:'Выберите чат из списка слева',writeMsg:'Сообщение',send:'Отправить',attach:'Файл',emoji:'Эмодзи',voice:'Голосовое',call:'Звонок',videoCall:'Видео',screen:'Экран',settings:'Настройки',members:'Участники',online:'в сети',offline:'был(а) недавно',account:'Аккаунт',privacy:'Конфиденциальность',notifications:'Уведомления',appearance:'Оформление',premium:'Qlyxo Premium',language:'Язык',theme:'Тема',logout:'Выйти',save:'Сохранить',cancel:'Отмена',create:'Создать',delete:'Удалить',edit:'Изменить',name:'Имя',description:'Описание',dm:'Личные',groups:'Группы',channels:'Каналы',favorites:'Избранное',createDM:'Написать',createGroup:'Новая группа',createChannel:'Новый канал',plus:'Qlyxo Premium',plusDesc:'Разблокируйте все возможности',boost:'Буст',shop:'Магазин',support:'Поддержать',sponsor:'Спонсор',reply:'Ответить',forward:'Переслать',pin:'Закрепить',unpin:'Открепить',typing:'печатает',sent:'отправлено',delivered:'доставлено',read:'прочитано',ad:'Реклама',getPlus:'Оформить',standard:'Стандарт 720p/30fps',hd:'HD 1080p/60fps',animated:'Анимированные аватары',banners:'Баннеры',badges:'Значки',themes:'Темы',level:'Уровень',boosts:'бустов',frame:'Рамка',effect:'Эффект',stickers:'Стикеры',donate:'Поддержать',donateDesc:'Получите значок "Ранний спонсор"',amount:'Сумма',thankYou:'Спасибо!',profile:'Профиль',status:'Статус',avatar:'Аватар',banner:'Баннер',change:'Изменить',nickname:'Имя',bio:'О себе',pinned:'Закреплено',forwardTo:'Переслать в',all:'Все',noResults:'Ничего не найдено',recordVoice:'Запись голосового',fillAll:'Заполните все поля',userNotFound:'Пользователь не найден',welcome:'Добро пожаловать в Qlyxo',registerSuccess:'Регистрация успешна',loginSuccess:'Вход выполнен',codeSent:'Код отправлен на почту',codeWrong:'Неверный код',codeExpired:'Код истёк',findUsers:'Поиск пользователей',createFirst:'Создайте первый чат',noChats:'У вас пока нет чатов',searchPlaceholder:'Поиск по имени или @username',onlyAdminCanPost:'Только админ может писать',boosted:'Буст применён',plusActivated:'Premium активирован',itemBought:'Куплено',donated:'Спасибо за поддержку!',themeApplied:'Тема применена',langChanged:'Язык изменён',profileSaved:'Профиль сохранён',chatCreated:'Чат создан',messageDeleted:'Сообщение удалено',messageEdited:'Сообщение изменено',pinnedMsg:'Сообщение закреплено',unpinnedMsg:'Сообщение откреплено',forwarded:'Переслано',reactionAdded:'Реакция добавлена',callStarted:'Звонок начат',callEnded:'Звонок завершён',screenShare:'Демонстрация экрана',micOn:'Микрофон включён',micOff:'Микрофон выключен',savedMessages:'Избранное',savedDesc:'Личные заметки и файлы',generalChat:'Общий чат Qlyxo',generalDesc:'Чат для всех пользователей Qlyxo',groupDesc:'Групповой чат',channelDesc:'Канал',admin:'Админ',subscriber:'Подписчик',member:'Участник',owner:'Владелец',subscribers:'подписчиков',members_count:'участников',viewProfile:'Профиль',sendMessage:'Написать',noMessages:'Сообщений пока нет',replyTo:'Ответ',forwardFrom:'Переслано от',edited:'изменено',justNow:'только что',authError:'Ошибка авторизации',networkError:'Ошибка сети',sending:'Отправка...',profileCreated:'Профиль создан',midnight:'Midnight Purple',emerald:'Emerald',dark:'Dark',premiumRequired:'Требуется Premium',activatePremium:'Активировать Premium',alreadyPremium:'У вас уже Premium',themes_unlocked:'Темы разблокированы',call_user:'Вызов пользователя',incoming_call:'Входящий звонок',video_call:'Видеозвонок',audio_call:'Аудиозвонок',connecting:'Соединение...',ringing:'Вызов...',ended:'Завершён',declined:'Отклонён',missed:'Пропущен',writeMessage:'Сообщение',allChats:'All',personal:'Personal',groups:'Groups',channels:'Channels',bots:'Bots',saved:'Saved'},
-  en:{chats:'Chats',search:'Search',newChat:'New chat',selectChat:'Select chat',startChat:'Select a chat',startChatDesc:'Pick a chat from the list',writeMsg:'Message',send:'Send',attach:'File',emoji:'Emoji',voice:'Voice',call:'Call',videoCall:'Video',screen:'Screen',settings:'Settings',members:'Members',online:'online',offline:'last seen recently',account:'Account',privacy:'Privacy',notifications:'Notifications',appearance:'Appearance',premium:'Qlyxo Premium',language:'Language',theme:'Theme',logout:'Log out',save:'Save',cancel:'Cancel',create:'Create',delete:'Delete',edit:'Edit',name:'Name',description:'Description',dm:'Direct',groups:'Groups',channels:'Channels',favorites:'Favorites',createDM:'Message',createGroup:'New group',createChannel:'New channel',plus:'Qlyxo Premium',plusDesc:'Unlock all features',boost:'Boost',shop:'Shop',support:'Support',sponsor:'Sponsor',reply:'Reply',forward:'Forward',pin:'Pin',unpin:'Unpin',typing:'is typing',sent:'sent',delivered:'delivered',read:'read',ad:'Ad',getPlus:'Get Premium',standard:'Standard 720p/30fps',hd:'HD 1080p/60fps',animated:'Animated avatars',banners:'Banners',badges:'Badges',themes:'Themes',level:'Level',boosts:'boosts',frame:'Frame',effect:'Effect',stickers:'Stickers',donate:'Donate',donateDesc:'Get "Early sponsor" badge',amount:'Amount',thankYou:'Thank you!',profile:'Profile',status:'Status',avatar:'Avatar',banner:'Banner',change:'Change',nickname:'Name',bio:'About',pinned:'Pinned',forwardTo:'Forward to',all:'All',noResults:'No results',recordVoice:'Recording voice',fillAll:'Fill all fields',userNotFound:'User not found',welcome:'Welcome to Qlyxo',registerSuccess:'Registration successful',loginSuccess:'Logged in',codeSent:'Code sent to email',codeWrong:'Wrong code',codeExpired:'Code expired',findUsers:'Find users',createFirst:'Create your first chat',noChats:'No chats yet',searchPlaceholder:'Search by name or @username',onlyAdminCanPost:'Only admin can post',boosted:'Boost applied',plusActivated:'Premium activated',itemBought:'Purchased',donated:'Thank you for support!',themeApplied:'Theme applied',langChanged:'Language changed',profileSaved:'Profile saved',chatCreated:'Chat created',messageDeleted:'Message deleted',messageEdited:'Message edited',pinnedMsg:'Message pinned',unpinnedMsg:'Message unpinned',forwarded:'Forwarded',reactionAdded:'Reaction added',callStarted:'Call started',callEnded:'Call ended',screenShare:'Screen sharing',micOn:'Mic on',micOff:'Mic off',savedMessages:'Saved Messages',savedDesc:'Personal notes and files',generalChat:'Qlyxo General',generalDesc:'Chat for all Qlyxo users',groupDesc:'Group chat',channelDesc:'Channel',admin:'Admin',subscriber:'Subscriber',member:'Member',owner:'Owner',subscribers:'subscribers',members_count:'members',viewProfile:'Profile',sendMessage:'Message',noMessages:'No messages yet',replyTo:'Reply',forwardFrom:'Forwarded from',edited:'edited',justNow:'just now',authError:'Auth error',networkError:'Network error',sending:'Sending...',profileCreated:'Profile created',midnight:'Midnight Purple',emerald:'Emerald',dark:'Dark',premiumRequired:'Premium required',activatePremium:'Activate Premium',alreadyPremium:'You already have Premium',themes_unlocked:'Themes unlocked',call_user:'Call user',incoming_call:'Incoming call',video_call:'Video call',audio_call:'Audio call',connecting:'Connecting...',ringing:'Ringing...',ended:'Ended',declined:'Declined',missed:'Missed',writeMessage:'Message',allChats:'All',personal:'Personal',groups:'Groups',channels:'Channels',bots:'Bots',saved:'Saved'}
+  ru:{chats:'Чаты',search:'Поиск',newChat:'Новый чат',selectChat:'Выберите чат',startChat:'Выберите чат',startChatDesc:'Выберите чат из списка слева',writeMsg:'Сообщение',send:'Отправить',attach:'Файл',emoji:'Эмодзи',voice:'Голосовое',call:'Звонок',videoCall:'Видео',screen:'Экран',settings:'Настройки',members:'Участники',online:'в сети',offline:'был(а) недавно',account:'Аккаунт',privacy:'Конфиденциальность',notifications:'Уведомления',appearance:'Оформление',premium:'Qlyxo Premium',language:'Язык',theme:'Тема',logout:'Выйти',save:'Сохранить',cancel:'Отмена',create:'Создать',delete:'Удалить',edit:'Изменить',name:'Имя',description:'Описание',dm:'Личные',groups:'Группы',channels:'Каналы',favorites:'Избранное',createDM:'Написать',createGroup:'Новая группа',createChannel:'Новый канал',plus:'Qlyxo Premium',plusDesc:'Разблокируйте все возможности',boost:'Буст',shop:'Магазин',support:'Поддержать',sponsor:'Спонсор',reply:'Ответить',forward:'Переслать',pin:'Закрепить',unpin:'Открепить',typing:'печатает',sent:'отправлено',delivered:'доставлено',read:'прочитано',ad:'Реклама',getPlus:'Оформить',standard:'Стандарт 720p/30fps',hd:'HD 1080p/60fps',animated:'Анимированные аватары',banners:'Баннеры',badges:'Значки',themes:'Темы',level:'Уровень',boosts:'бустов',frame:'Рамка',effect:'Эффект',stickers:'Стикеры',donate:'Поддержать',donateDesc:'Получите значок "Ранний спонсор"',amount:'Сумма',thankYou:'Спасибо!',profile:'Профиль',status:'Статус',avatar:'Аватар',banner:'Баннер',change:'Изменить',nickname:'Имя',bio:'О себе',pinned:'Закреплено',forwardTo:'Переслать в',all:'Все',noResults:'Ничего не найдено',recordVoice:'Запись голосового',fillAll:'Заполните все поля',userNotFound:'Пользователь не найден',welcome:'Добро пожаловать в Qlyxo',registerSuccess:'Регистрация успешна',loginSuccess:'Вход выполнен',codeSent:'Код отправлен на почту',codeWrong:'Неверный код',codeExpired:'Код истёк',findUsers:'Поиск пользователей',createFirst:'Создайте первый чат',noChats:'У вас пока нет чатов',searchPlaceholder:'Поиск по имени или @username',onlyAdminCanPost:'Только админ может писать',boosted:'Буст применён',plusActivated:'Premium активирован',itemBought:'Куплено',donated:'Спасибо за поддержку!',themeApplied:'Тема применена',langChanged:'Язык изменён',profileSaved:'Профиль сохранён',chatCreated:'Чат создан',messageDeleted:'Сообщение удалено',messageEdited:'Сообщение изменено',pinnedMsg:'Сообщение закреплено',unpinnedMsg:'Сообщение откреплено',forwarded:'Переслано',reactionAdded:'Реакция добавлена',callStarted:'Звонок начат',callEnded:'Звонок завершён',screenShare:'Демонстрация экрана',micOn:'Микрофон включён',micOff:'Микрофон выключен',savedMessages:'Избранное',savedDesc:'Личные заметки и файлы',generalChat:'Общий чат Qlyxo',generalDesc:'Чат для всех пользователей Qlyxo',groupDesc:'Групповой чат',channelDesc:'Канал',admin:'Админ',subscriber:'Подписчик',member:'Участник',owner:'Владелец',subscribers:'подписчиков',members_count:'участников',viewProfile:'Профиль',sendMessage:'Написать',noMessages:'Сообщений пока нет',replyTo:'Ответ',forwardFrom:'Переслано от',edited:'изменено',justNow:'только что',authError:'Ошибка авторизации',networkError:'Ошибка сети',sending:'Отправка...',profileCreated:'Профиль создан',midnight:'Midnight Purple',emerald:'Emerald',dark:'Dark',premiumRequired:'Требуется Premium',activatePremium:'Активировать Premium',alreadyPremium:'У вас уже Premium',themes_unlocked:'Темы разблокированы',call_user:'Вызов пользователя',incoming_call:'Входящий звонок',video_call:'Видеозвонок',audio_call:'Аудиозвонок',connecting:'Соединение...',ringing:'Вызов...',ended:'Завершён',declined:'Отклонён',missed:'Пропущен',writeMessage:'Сообщение',allChats:'All',personal:'Personal',groups:'Groups',channels:'Channels',bots:'Bots',saved:'Saved',enableNotifications:'Включить уведомления'},
+  en:{chats:'Chats',search:'Search',newChat:'New chat',selectChat:'Select chat',startChat:'Select a chat',startChatDesc:'Pick a chat from the list',writeMsg:'Message',send:'Send',attach:'File',emoji:'Emoji',voice:'Voice',call:'Call',videoCall:'Video',screen:'Screen',settings:'Settings',members:'Members',online:'online',offline:'last seen recently',account:'Account',privacy:'Privacy',notifications:'Notifications',appearance:'Appearance',premium:'Qlyxo Premium',language:'Language',theme:'Theme',logout:'Log out',save:'Save',cancel:'Cancel',create:'Create',delete:'Delete',edit:'Edit',name:'Name',description:'Description',dm:'Direct',groups:'Groups',channels:'Channels',favorites:'Favorites',createDM:'Message',createGroup:'New group',createChannel:'New channel',plus:'Qlyxo Premium',plusDesc:'Unlock all features',boost:'Boost',shop:'Shop',support:'Support',sponsor:'Sponsor',reply:'Reply',forward:'Forward',pin:'Pin',unpin:'Unpin',typing:'is typing',sent:'sent',delivered:'delivered',read:'read',ad:'Ad',getPlus:'Get Premium',standard:'Standard 720p/30fps',hd:'HD 1080p/60fps',animated:'Animated avatars',banners:'Banners',badges:'Badges',themes:'Themes',level:'Level',boosts:'boosts',frame:'Frame',effect:'Effect',stickers:'Stickers',donate:'Donate',donateDesc:'Get "Early sponsor" badge',amount:'Amount',thankYou:'Thank you!',profile:'Profile',status:'Status',avatar:'Avatar',banner:'Banner',change:'Change',nickname:'Name',bio:'About',pinned:'Pinned',forwardTo:'Forward to',all:'All',noResults:'No results',recordVoice:'Recording voice',fillAll:'Fill all fields',userNotFound:'User not found',welcome:'Welcome to Qlyxo',registerSuccess:'Registration successful',loginSuccess:'Logged in',codeSent:'Code sent to email',codeWrong:'Wrong code',codeExpired:'Code expired',findUsers:'Find users',createFirst:'Create your first chat',noChats:'No chats yet',searchPlaceholder:'Search by name or @username',onlyAdminCanPost:'Only admin can post',boosted:'Boost applied',plusActivated:'Premium activated',itemBought:'Purchased',donated:'Thank you for support!',themeApplied:'Theme applied',langChanged:'Language changed',profileSaved:'Profile saved',chatCreated:'Chat created',messageDeleted:'Message deleted',messageEdited:'Message edited',pinnedMsg:'Message pinned',unpinnedMsg:'Message unpinned',forwarded:'Forwarded',reactionAdded:'Reaction added',callStarted:'Call started',callEnded:'Call ended',screenShare:'Screen sharing',micOn:'Mic on',micOff:'Mic off',savedMessages:'Saved Messages',savedDesc:'Personal notes and files',generalChat:'Qlyxo General',generalDesc:'Chat for all Qlyxo users',groupDesc:'Group chat',channelDesc:'Channel',admin:'Admin',subscriber:'Subscriber',member:'Member',owner:'Owner',subscribers:'subscribers',members_count:'members',viewProfile:'Profile',sendMessage:'Message',noMessages:'No messages yet',replyTo:'Reply',forwardFrom:'Forwarded from',edited:'edited',justNow:'just now',authError:'Auth error',networkError:'Network error',sending:'Sending...',profileCreated:'Profile created',midnight:'Midnight Purple',emerald:'Emerald',dark:'Dark',premiumRequired:'Premium required',activatePremium:'Activate Premium',alreadyPremium:'You already have Premium',themes_unlocked:'Themes unlocked',call_user:'Call user',incoming_call:'Incoming call',video_call:'Video call',audio_call:'Audio call',connecting:'Connecting...',ringing:'Ringing...',ended:'Ended',declined:'Declined',missed:'Missed',writeMessage:'Message',allChats:'All',personal:'Personal',groups:'Groups',channels:'Channels',bots:'Bots',saved:'Saved',enableNotifications:'Enable notifications'}
 };
 let lang='ru';
 const t=(k)=>T[lang][k]||T.ru[k]||k;
@@ -688,7 +673,7 @@ const State={
   isCallMuted:false,isCallCamOff:true,isCallSpeakerOn:true,otpEmail:null,otpMode:'login',
   pendingUsername:null,pendingName:null,profiles:[],chats:[],messages:{},
   messagesSub:null,callsSub:null,localStream:null,peerConnection:null,incomingCall:null,
-  typingTimeout:null,typingUsers:{},currentCallId:null
+  typingTimeout:null,typingUsers:{},currentCallId:null,unreadCount:0
 };
 
 const Backend={
@@ -706,6 +691,110 @@ const Backend={
   async updateCall(id,updates){const{error}=await sb.from('calls').update(updates).eq('id',id);if(error)throw new Error(error.message);},
   async deleteMessage(msgId){const{error}=await sb.from('messages').delete().eq('id',msgId);if(error)throw new Error(error.message);},
   async updateProfile(userId,updates){const{data,error}=await sb.from('profiles').update(updates).eq('id',userId).select().single();if(error)throw new Error(error.message);return data;}
+};
+
+const Notifications={
+  audioCtx:null,
+  ringtoneInterval:null,
+  messageSound:null,
+  
+  init(){
+    if(!this.audioCtx){
+      this.audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+    }
+  },
+  
+  async requestPermission(){
+    if(!('Notification' in window)){
+      UI.toast('warning','Notifications','Browser does not support notifications');
+      return;
+    }
+    const permission=await Notification.requestPermission();
+    if(permission==='granted'){
+      UI.toast('success','Notifications','Notifications enabled');
+    }else{
+      UI.toast('error','Notifications','Permission denied');
+    }
+  },
+  
+  playRingtone(){
+    this.init();
+    if(this.ringtoneInterval)return;
+    
+    const playRing=()=>{
+      const osc=this.audioCtx.createOscillator();
+      const gain=this.audioCtx.createGain();
+      osc.connect(gain);
+      gain.connect(this.audioCtx.destination);
+      
+      osc.frequency.setValueAtTime(800,this.audioCtx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(600,this.audioCtx.currentTime+0.1);
+      osc.frequency.exponentialRampToValueAtTime(800,this.audioCtx.currentTime+0.2);
+      
+      gain.gain.setValueAtTime(0.3,this.audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01,this.audioCtx.currentTime+0.5);
+      
+      osc.start(this.audioCtx.currentTime);
+      osc.stop(this.audioCtx.currentTime+0.5);
+    };
+    
+    playRing();
+    this.ringtoneInterval=setInterval(playRing,1500);
+  },
+  
+  stopRingtone(){
+    if(this.ringtoneInterval){
+      clearInterval(this.ringtoneInterval);
+      this.ringtoneInterval=null;
+    }
+  },
+  
+  playMessageSound(){
+    this.init();
+    const osc=this.audioCtx.createOscillator();
+    const gain=this.audioCtx.createGain();
+    osc.connect(gain);
+    gain.connect(this.audioCtx.destination);
+    
+    osc.frequency.setValueAtTime(1000,this.audioCtx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(800,this.audioCtx.currentTime+0.1);
+    
+    gain.gain.setValueAtTime(0.2,this.audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.01,this.audioCtx.currentTime+0.15);
+    
+    osc.start(this.audioCtx.currentTime);
+    osc.stop(this.audioCtx.currentTime+0.15);
+  },
+  
+  showIncomingCall(callerName){
+    if(Notification.permission==='granted'){
+      new Notification('Incoming call in Qlyxo',{
+        body:callerName+' is calling you',
+        icon:'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">📞</text></svg>',
+        requireInteraction:true,
+        tag:'incoming-call'
+      });
+    }
+  },
+  
+  showMessageNotification(senderName,messageText){
+    if(Notification.permission==='granted'){
+      new Notification(senderName,{
+        body:messageText,
+        icon:'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">💬</text></svg>',
+        tag:'new-message',
+        silent:false
+      });
+    }
+  },
+  
+  updateTitle(hasUnread){
+    if(hasUnread){
+      document.title=`(${State.unreadCount}) New message — Qlyxo`;
+    }else{
+      document.title='Qlyxo';
+    }
+  }
 };
 
 const Auth={
@@ -747,6 +836,7 @@ const Auth={
       State.currentUser={id:profile.id,name:profile.name||profile.username,username:profile.username,email:profile.email,avatar:null,banner:null,status:'online',statusText:'',bio:profile.bio||'',plus:profile.is_premium||false,sponsor:false,frame:null,effect:null,theme:'dark'};
       localStorage.setItem('qlyxo_session',JSON.stringify({userId:profile.id,email:State.otpEmail}));
       await App.init();
+      Notifications.requestPermission();
       UI.toast('success',State.otpMode==='register'?t('registerSuccess'):t('loginSuccess'),t('welcome'));
     }catch(e){errEl.textContent=e.message||t('authError');inputs.forEach(i=>{i.classList.add('error');setTimeout(()=>i.classList.remove('error'),300);});}
     finally{btn.disabled=false;btn.textContent='Confirm';}
@@ -769,6 +859,7 @@ const App={
     UI.ensureLocalChats();UI.renderFolders();UI.renderChats();UI.renderEmoji();UI.updateUserUI();UI.updateDrawer();
     if(!State.currentChat){const saved=State.chats.find(c=>c.id==='saved');if(saved)UI.openChat('saved');}
     App.subscribeToGlobalMessages();App.subscribeToCalls();
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden){State.unreadCount=0;Notifications.updateTitle(false);}});
   },
   subscribeToGlobalMessages(){
     if(State.messagesSub)sb.removeChannel(State.messagesSub);
@@ -778,7 +869,21 @@ const App={
         const chatId=msg.receiver_id==='saved'||msg.sender_id==='saved'?'saved':msg.receiver_id==='general'||msg.sender_id==='general'?'general':msg.sender_id===State.currentUser.id?msg.receiver_id:msg.sender_id;
         if(!State.messages[chatId])State.messages[chatId]=[];
         const exists=State.messages[chatId].some(m=>m.id===msg.id);
-        if(!exists){const mapped=App.mapMessage(msg);State.messages[chatId].push(mapped);if(State.currentChat===chatId)UI.renderMessages();else{const chat=State.chats.find(c=>c.id===chatId);if(chat){chat.lastMsg=mapped.text||'(file)';chat.time=Date.now();chat.unread=(chat.unread||0)+1;UI.renderChats();}}}
+        if(!exists){
+          const mapped=App.mapMessage(msg);
+          State.messages[chatId].push(mapped);
+          if(msg.sender_id!==State.currentUser.id){
+            if(document.hidden||State.currentChat!==chatId){
+              State.unreadCount++;
+              Notifications.updateTitle(true);
+              const sender=App.getUserById(msg.sender_id);
+              Notifications.playMessageSound();
+              Notifications.showMessageNotification(sender?.name||'Someone',mapped.text||'New message');
+            }
+          }
+          if(State.currentChat===chatId)UI.renderMessages();
+          else{const chat=State.chats.find(c=>c.id===chatId);if(chat){chat.lastMsg=mapped.text||'(file)';chat.time=Date.now();chat.unread=(chat.unread||0)+1;UI.renderChats();}}
+        }
       }
     }).subscribe();
   },
@@ -840,10 +945,52 @@ const App={
     UI.toast('success',t('callStarted'),other?.name||'');
     try{const call=await Backend.insertCall({caller_id:State.currentUser.id,callee_id:otherId,type:'offer',signal:{type,startedAt:Date.now()},created_at:new Date().toISOString()});State.currentCallId=call.id;setTimeout(()=>{document.getElementById('callStatus').textContent=t('connecting');},2000);}catch(e){console.error('Call insert error:',e);}
   },
-  handleIncomingCall(call){const caller=App.getUserById(call.caller_id);State.incomingCall=call;document.getElementById('incomingName').textContent=caller?.name||t('call_user');document.getElementById('incomingType').textContent=call.signal?.type==='video'?t('video_call'):t('audio_call');document.getElementById('incomingAvatar').textContent=(caller?.name||'?')[0].toUpperCase();document.getElementById('incomingAvatar').style.background=`linear-gradient(135deg,${Utils.avatarColor(caller?.name||'')},var(--pink))`;document.getElementById('incomingCall').classList.add('show');},
-  async acceptCall(){if(!State.incomingCall)return;document.getElementById('incomingCall').classList.remove('show');const call=State.incomingCall;State.incomingCall=null;document.getElementById('callTitle').textContent=App.getUserById(call.caller_id)?.name||t('call');document.getElementById('callOverlay').classList.add('show');document.getElementById('callStatus').textContent=t('connecting');const videos=document.getElementById('callVideos');videos.className='call-videos dual';videos.innerHTML=`<div class="video-container"><div class="placeholder">${(State.currentUser.name||'?')[0].toUpperCase()}</div><div class="user-info"><div class="avatar">${(State.currentUser.name||'?')[0].toUpperCase()}</div><div class="name">${lang==='ru'?'Вы':'You'}</div></div></div><div class="video-container"><div class="placeholder">${(App.getUserById(call.caller_id)?.name||'?')[0].toUpperCase()}</div><div class="user-info"><div class="avatar">${(App.getUserById(call.caller_id)?.name||'?')[0].toUpperCase()}</div><div class="name">${App.getUserById(call.caller_id)?.name||''}</div></div></div>`;try{State.localStream=await navigator.mediaDevices.getUserMedia({audio:true,video:call.signal?.type==='video'});const localVideos=videos.querySelectorAll('.video-container video');if(localVideos[0]){localVideos[0].srcObject=State.localStream;localVideos[0].autoplay=true;localVideos[0].muted=true;}}catch(e){UI.toast('warning','Media',lang==='ru'?'Нет доступа к медиа':'No media access');}State.callDuration=0;State.callInterval=setInterval(()=>{State.callDuration++;const m=Math.floor(State.callDuration/60).toString().padStart(2,'0');const s=(State.callDuration%60).toString().padStart(2,'0');document.getElementById('callDuration').textContent=`${m}:${s}`;},1000);try{await Backend.updateCall(call.id,{type:'answer',signal:{type:call.signal?.type,answeredAt:Date.now()}});}catch(e){}},
-  declineCall(){if(!State.incomingCall)return;Backend.updateCall(State.incomingCall.id,{type:'end',signal:{endedAt:Date.now(),reason:'declined'}}).catch(()=>{});State.incomingCall=null;document.getElementById('incomingCall').classList.remove('show');UI.toast('warning',t('call'),t('declined'));},
-  endCall(){document.getElementById('callOverlay').classList.remove('show');if(State.callInterval){clearInterval(State.callInterval);State.callInterval=null;}if(State.localStream){State.localStream.getTracks().forEach(t=>t.stop());State.localStream=null;}if(State.peerConnection){State.peerConnection.close();State.peerConnection=null;}if(State.currentCallId){Backend.updateCall(State.currentCallId,{type:'end',signal:{endedAt:Date.now()}}).catch(()=>{});State.currentCallId=null;}State.callDuration=0;UI.toast('success',t('callEnded'),'');},
+  handleIncomingCall(call){
+    const caller=App.getUserById(call.caller_id);
+    State.incomingCall=call;
+    document.getElementById('incomingName').textContent=caller?.name||t('call_user');
+    document.getElementById('incomingType').textContent=call.signal?.type==='video'?t('video_call'):t('audio_call');
+    document.getElementById('incomingAvatar').textContent=(caller?.name||'?')[0].toUpperCase();
+    document.getElementById('incomingAvatar').style.background=`linear-gradient(135deg,${Utils.avatarColor(caller?.name||'')},var(--pink))`;
+    document.getElementById('incomingCall').classList.add('show');
+    Notifications.playRingtone();
+    Notifications.showIncomingCall(caller?.name||'Someone');
+  },
+  async acceptCall(){
+    Notifications.stopRingtone();
+    if(!State.incomingCall)return;
+    document.getElementById('incomingCall').classList.remove('show');
+    const call=State.incomingCall;
+    State.incomingCall=null;
+    document.getElementById('callTitle').textContent=App.getUserById(call.caller_id)?.name||t('call');
+    document.getElementById('callOverlay').classList.add('show');
+    document.getElementById('callStatus').textContent=t('connecting');
+    const videos=document.getElementById('callVideos');
+    videos.className='call-videos dual';
+    videos.innerHTML=`<div class="video-container"><div class="placeholder">${(State.currentUser.name||'?')[0].toUpperCase()}</div><div class="user-info"><div class="avatar">${(State.currentUser.name||'?')[0].toUpperCase()}</div><div class="name">${lang==='ru'?'Вы':'You'}</div></div></div><div class="video-container"><div class="placeholder">${(App.getUserById(call.caller_id)?.name||'?')[0].toUpperCase()}</div><div class="user-info"><div class="avatar">${(App.getUserById(call.caller_id)?.name||'?')[0].toUpperCase()}</div><div class="name">${App.getUserById(call.caller_id)?.name||''}</div></div></div>`;
+    try{State.localStream=await navigator.mediaDevices.getUserMedia({audio:true,video:call.signal?.type==='video'});const localVideos=videos.querySelectorAll('.video-container video');if(localVideos[0]){localVideos[0].srcObject=State.localStream;localVideos[0].autoplay=true;localVideos[0].muted=true;}}catch(e){UI.toast('warning','Media',lang==='ru'?'Нет доступа к медиа':'No media access');}
+    State.callDuration=0;
+    State.callInterval=setInterval(()=>{State.callDuration++;const m=Math.floor(State.callDuration/60).toString().padStart(2,'0');const s=(State.callDuration%60).toString().padStart(2,'0');document.getElementById('callDuration').textContent=`${m}:${s}`;},1000);
+    try{await Backend.updateCall(call.id,{type:'answer',signal:{type:call.signal?.type,answeredAt:Date.now()}});}catch(e){}
+  },
+  declineCall(){
+    Notifications.stopRingtone();
+    if(!State.incomingCall)return;
+    Backend.updateCall(State.incomingCall.id,{type:'end',signal:{endedAt:Date.now(),reason:'declined'}}).catch(()=>{});
+    State.incomingCall=null;
+    document.getElementById('incomingCall').classList.remove('show');
+    UI.toast('warning',t('call'),t('declined'));
+  },
+  endCall(){
+    Notifications.stopRingtone();
+    document.getElementById('callOverlay').classList.remove('show');
+    if(State.callInterval){clearInterval(State.callInterval);State.callInterval=null;}
+    if(State.localStream){State.localStream.getTracks().forEach(t=>t.stop());State.localStream=null;}
+    if(State.peerConnection){State.peerConnection.close();State.peerConnection=null;}
+    if(State.currentCallId){Backend.updateCall(State.currentCallId,{type:'end',signal:{endedAt:Date.now()}}).catch(()=>{});State.currentCallId=null;}
+    State.callDuration=0;
+    UI.toast('success',t('callEnded'),'');
+  },
   toggleCallMic(){State.isCallMuted=!State.isCallMuted;document.getElementById('callMicBtn').classList.toggle('active',State.isCallMuted);if(State.localStream)State.localStream.getAudioTracks().forEach(t=>t.enabled=!State.isCallMuted);},
   toggleCallCam(){State.isCallCamOff=!State.isCallCamOff;document.getElementById('callCamBtn').classList.toggle('active',!State.isCallCamOff);if(State.localStream)State.localStream.getVideoTracks().forEach(t=>t.enabled=!State.isCallCamOff);},
   toggleCallSpeaker(){State.isCallSpeakerOn=!State.isCallSpeakerOn;document.getElementById('callSpeakerBtn').classList.toggle('active',!State.isCallSpeakerOn);},
@@ -906,6 +1053,7 @@ const UI={
     UI.renderMessages();UI.showAd(c);UI.showPinnedBar(c);
     if(window.innerWidth<=900)document.getElementById('app').classList.add('chat-open');
     setTimeout(()=>document.getElementById('messageInput').focus(),100);
+    State.unreadCount=0;Notifications.updateTitle(false);
   },
   closeChat(){document.getElementById('app').classList.remove('chat-open');},
   showAd(c){const existing=document.querySelector('.ad-block');if(existing)existing.remove();if(c.type==='channel'&&c.public){const ad=document.createElement('div');ad.className='ad-block';ad.innerHTML=`<div style="flex:1"><div class="label">${t('ad')}</div><div class="title">${t('plus')}</div><div class="desc">${t('adText')}</div></div><button class="cta" onclick="UI.openPremium()">${t('getPlus')}</button>`;document.querySelector('.chat-area').insertBefore(ad,document.getElementById('messagesList'));}},
@@ -943,7 +1091,7 @@ const UI={
   },
   renderEmoji(){
     const picker=document.getElementById('emojiPicker');
-    const cats={'😀':['😀','😃','😄','😁','😆','😅','🤣','😂','🙂','🙃','😉','😊','😇','🥰','😍','🤩','😘','😗','😚','😙','🥲','😋','😛','😜','🤪','😝','🤑','🤗','🤭','🤫','🤔','🤐','🤨','😐','😑','😶','😏','😒','🙄','😬','🤥','😌','😔','😪','🤤','😴','😷','🤒','🤕','🤢','🤮','🥵','🥶','🥴','😵','🤯','🤠','🥳','🥸','😎','🤓','🧐'],'👋':['👋','🤚','🖐','✋','🖖','👌','🤌','🤏','✌️','🤞','🤟','🤘','🤙','👈','👉','👆','','👇','☝️','👍','👎','✊','👊','🤛','🤜','👏','🙌','👐','🤲','🤝','🙏','✍️','💪','🦾','🦵','🦶','👂','🦻','👃','🧠','🫀','🫁','🦷','🦴','👀','👁','👅','👄'],'❤️':['❤️','🧡','💛','💚','💙','💜','🖤','🤍','🤎','💔','❣️','💕','💞','💓','💗','💖','💘','💝','💟','♥️','💌','💋','💯','💢','💥','💫','💦','💨','🕳','💬','👁‍🗨','🗨','🗯','💭','💤'],'🐶':['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🐨','🐯','🦁','🐮','🐷','🐸','🐵','🙈','🙉','🙊','🐒','🐔','🐧','🐦','🐤','🐣','🐥','🦆','🦅','🦉','🦇','🐺','🐗','🐴','🦄','🐝','🪱','🐛','🦋','🐌','🐞','🐜','🪰','🪲','🪳','🦟','🦗','🕷','🕸','🦂','🐢','🐍','🦎','🦖','🦕','🐙','🦑','🦐','🦞','🦀','🐡','🐠','🐟','🐬','🐳','🐋','🦈','🐊','🐅','🐆','🦓','🦍','🦧','🐘','🦛','🦏','🐪','🐫','🦒','🦘','🐃','🐂','🐄','🐎','🐖','🐏','🐑','🦙','🐐','🦌','🐕','🐩','🦮','🐕‍🦺','🐈','🐈‍⬛','🪶','🐓','🦃','🦤','🦚','🦜','🦢','🦩','🕊','🐇','🦝','🦨','🦡','🦫','🦦','🦥','🐁','🐀','🐿','🦔'],'🍏':['🍏','🍎','🍐','🍊','🍋','🍌','🍉','🍇','🍓','🫐','🍈','🍒','🍑','🥭','🍍','🥥','🥝','🍅','🍆','🥑','🥦','🥬','🥒','🌶','🫑','🌽','🥕','🫒','🧄','🧅','','🍠','🥐','🥯','🍞','🥖','🥨','🧀','🥚','🍳','🧈','🥞','🧇','🥓','🥩','🍗','🍖','🦴','🌭','🍔','🍟','🍕','🫓','🥪','🥙','🧆','🌮','🌯','🫔','🥗','🥘','🫕','🥫','','🍜','🍲','🍛','🍣','🍱','🥟','🦪','🍤','🍙','🍚','🍘','🍥','🥠','🥮','🍢','🍡','🍧','🍨','🍦','🥧','🧁','🍰','🎂','🍮','🍭','🍬','🍫','🍿','🍩','🍪','🌰','🥜','🍯'],'⚽':['⚽','🏀','🏈','⚾','🥎','🎾','🏐','🏉','🥏','🎱','🪀','🏓','🏸','🏒','🏑','🥍','🏏','🪃','','⛳','🪁','🏹','🎣','🤿','🥊','🥋','🎽','🛹','🛼','🛷','⛸','🥌','🎿','⛷','🏂','🪂','🏋️','🤼','🤸','🤺','⛹️','🤾','🏌️','🏇','🧘','🏄','🏊','🤽','🚣','🧗','🚵','🚴','🏆','🥇','🥈','🥉','🏅','🎖','🏵','🎗','🎫','🎟','🎪','🤹','🎭','🩰','🎨','🎬','🎤','🎧','🎼','','🥁','🪘','🎷','🎺','🪗','🎸','🪕','🎻','🎲','♟','🎯','🎳','🎮','🎰','🧩']};
+    const cats={'😀':['😀','😃','😄','😁','😆','😅','🤣','😂','🙂','🙃','😉','😊','😇','🥰','😍','🤩','😘','😗','😚','😙','🥲','😋','😛','😜','🤪','😝','🤑','🤗','🤭','🤫','🤔','🤐','🤨','😐','😑','😶','😏','😒','🙄','😬','🤥','😌','😔','😪','🤤','😴','😷','🤒','🤕','🤢','🤮','🥵','🥶','🥴','😵','🤯','🤠','🥳','🥸','😎','🤓','🧐'],'👋':['👋','🤚','🖐','✋','🖖','👌','🤌','🤏','✌️','🤞','🤟','🤘','🤙','👈','👉','👆','','👇','☝️','👍','👎','✊','👊','🤛','🤜','👏','🙌','👐','🤲','🤝','🙏','✍️','💪','🦾','🦵','🦶','👂','🦻','👃','🧠','🫀','🫁','🦷','🦴','👀','👁','👅','👄'],'❤️':['❤️','🧡','💛','💚','💙','💜','🖤','🤍','🤎','💔','❣️','💕','💞','💓','💗','💖','💘','💝','💟','♥️','💌','💋','💯','💢','💥','💫','💦','💨','🕳','💬','👁‍🗨','🗨','🗯','💭','💤'],'🐶':['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🐨','🐯','🦁','🐮','🐷','🐸','🐵','🙈','🙉','🙊','🐒','🐔','🐧','🐦','🐤','🐣','🐥','🦆','🦅','🦉','🦇','🐺','🐗','🐴','🦄','🐝','🪱','🐛','🦋','🐌','🐞','🐜','🪰','🪲','🪳','🦟','🦗','🕷','🕸','🦂','🐢','🐍','🦎','🦖','🦕','🐙','🦑','🦐','🦞','🦀','🐡','🐠','🐟','🐬','🐳','🐋','🦈','🐊','🐅','🐆','🦓','🦍','🦧','🐘','🦛','🦏','','🐫','🦒','🦘','🐃','🐂','🐄','🐎','🐖','🐏','🐑','🦙','🐐','🦌','🐕','🐩','🦮','🐕‍🦺','🐈','🐈‍⬛','🪶','🐓','🦃','🦤','🦚','🦜','🦢','🦩','🕊','🐇','🦝','🦨','🦡','🦫','🦦','🦥','🐁','🐀','🐿','🦔'],'🍏':['🍏','🍎','🍐','🍊','🍋','🍌','🍉','🍇','🍓','🫐','🍈','🍒','🍑','🥭','🍍','🥥','🥝','🍅','🍆','🥑','🥦','🥬','🥒','🌶','🫑','🌽','🥕','🫒','🧄','🧅','','🍠','🥐','🥯','🍞','🥖','🥨','🧀','🥚','🍳','🧈','🥞','🧇','🥓','🥩','🍗','🍖','🦴','🌭','🍔','🍟','🍕','🫓','🥪','🥙','🧆','🌮','🌯','🫔','🥗','🥘','🫕','🥫','','🍜','🍲','🍛','🍣','🍱','🥟','🦪','🍤','🍙','🍚','🍘','🍥','🥠','🥮','🍢','🍡','🍧','🍨','🍦','🥧','🧁','🍰','🎂','🍮','🍭','🍬','🍫','🍿','🍩','🍪','🌰','🥜','🍯'],'⚽':['⚽','🏀','🏈','⚾','🥎','🎾','🏐','🏉','🥏','🎱','🪀','🏓','🏸','🏒','🏑','','🏏','🪃','','⛳','🪁','🏹','🎣','🤿','🥊','🥋','🎽','🛹','🛼','🛷','⛸','🥌','🎿','⛷','🏂','🪂','🏋️','🤼','🤸','🤺','⛹️','🤾','🏌️','🏇','🧘','🏄','🏊','🤽','🚣','🧗','🚵','🚴','🏆','🥇','🥈','🥉','🏅','🎖','🏵','🎗','🎫','🎟','🎪','🤹','🎭','🩰','🎨','🎬','🎤','🎧','🎼','','🥁','🪘','🎷','🎺','🪗','🎸','🪕','🎻','🎲','♟','🎯','🎳','🎮','🎰','🧩']};
     picker.innerHTML='';Object.entries(cats).forEach(([cat,list])=>{const ce=document.createElement('div');ce.className='cat';ce.textContent=cat;picker.appendChild(ce);const g=document.createElement('div');g.className='grid';list.forEach(e=>{const b=document.createElement('button');b.textContent=e;b.onclick=()=>UI.insertEmoji(e);g.appendChild(b);});picker.appendChild(g);});
   },
   updateUserUI(){document.getElementById('userName').innerHTML=(State.currentUser.name||'')+(State.currentUser.plus?' <span style="color:var(--yellow);font-size:11px">⭐</span>':'')+(State.currentUser.sponsor?' <span style="color:var(--pink);font-size:11px">💎</span>':'');document.getElementById('userTag').textContent='@'+(State.currentUser.username||'');const av=document.getElementById('userAvatar');av.style.background=Utils.avatarColor(State.currentUser.name||State.currentUser.username||'?');if(State.currentUser.avatar)av.innerHTML=`<img src="${State.currentUser.avatar}"><div class="status"></div>`;else av.innerHTML=`<span id="userAvatarText">${(State.currentUser.name||State.currentUser.username||'?')[0].toUpperCase()}</span><div class="status"></div>`;},
@@ -953,7 +1101,7 @@ const UI={
   async createDM(userId){const u=App.getUserById(userId);if(!u)return;const existing=State.chats.find(c=>c.type==='dm'&&c.members.includes(userId));if(existing){UI.openChat(existing.id);UI.closeModal();return;}const chat={id:userId,type:'dm',name:u.name||u.username,members:[State.currentUser.id,userId],lastMsg:'',time:0,unread:0};State.chats.unshift(chat);UI.closeModal();UI.renderChats();UI.openChat(chat.id);UI.toast('success',t('chatCreated'),u.name||u.username);},
   showNewChatModal(){UI.showModal(`<h2>${t('newChat')}</h2><p class="subtitle">${t('createFirst')}</p><div style="display:grid;gap:10px"><button class="btn btn-secondary" onclick="UI.closeModal();UI.showSearchUsers()" style="justify-content:flex-start;text-align:left"><span style="font-size:22px">🔍</span><div><div style="font-weight:600">${t('findUsers')}</div><div style="font-size:12px;color:var(--tx-muted)">${t('searchPlaceholder')}</div></div></button><button class="btn btn-secondary" onclick="UI.closeModal();UI.showCreateGroup()" style="justify-content:flex-start;text-align:left"><span style="font-size:22px">👥</span><div><div style="font-weight:600">${t('createGroup')}</div><div style="font-size:12px;color:var(--tx-muted)">${lang==='ru'?'До 1000 участников':'Up to 1000 members'}</div></div></button><button class="btn btn-secondary" onclick="UI.closeModal();UI.showCreateChannel()" style="justify-content:flex-start;text-align:left"><span style="font-size:22px">📢</span><div><div style="font-weight:600">${t('createChannel')}</div><div style="font-size:12px;color:var(--tx-muted)">${t('public')}</div></div></button></div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);},
   showSearchUsers(){UI.showModal(`<h2>🔍 ${t('findUsers')}</h2><div class="form-group"><label>@username</label><input type="text" id="searchUserInput" placeholder="@username" oninput="UI.searchUsers(this.value)"></div><div id="searchResults" style="max-height:300px;overflow-y:auto"></div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);setTimeout(()=>document.getElementById('searchUserInput').focus(),100);},
-  async searchUsers(query){const results=document.getElementById('searchResults');if(!query.trim()){results.innerHTML='';return;}try{const users=await Backend.getAllProfiles();const q=query.toLowerCase().replace(/^@/,'');const filtered=users.filter(u=>u.username.toLowerCase().includes(q)||(u.name||'').toLowerCase().includes(q));results.innerHTML=filtered.filter(u=>u.id!==State.currentUser.id).map(u=>{const avatarBg=Utils.avatarColor(u.name||u.username);return`<button class="btn btn-secondary" onclick="App.createDM('${u.id}')" style="justify-content:flex-start;text-align:left;margin-bottom:6px"><div class="chat-avatar" style="width:48px;height:48px;font-size:18px;background:${avatarBg}">${(u.name||u.username)[0].toUpperCase()}</div><div style="flex:1;text-align:left"><div style="font-weight:600">${Utils.escapeHtml(u.name||u.username)}${u.is_premium?' <span style="color:var(--yellow)">⭐</span>':''}</div><div style="font-size:12px;color:var(--tx-muted)">@${Utils.escapeHtml(u.username)}</div></div></button>`;}).join('')||`<div style="color:var(--tx-muted);text-align:center;padding:20px">${t('noResults')}</div>`;}catch(e){results.innerHTML=`<div style="color:var(--red);text-align:center;padding:20px">${e.message}</div>`;}},
+  async searchUsers(query){const results=document.getElementById('searchResults');if(!query.trim()){results.innerHTML='';return;}try{const users=await Backend.getAllProfiles();const q=query.toLowerCase().replace(/^@/,'');const filtered=users.filter(u=>u.username.toLowerCase().includes(q)||(u.name||'').toLowerCase().includes(q));results.innerHTML=filtered.filter(u=>u.id!==State.currentUser.id).map(u=>{const avatarBg=Utils.avatarColor(u.name||u.username);return`<button class="btn btn-secondary" onclick="App.createDM('${u.id}')" style="justify-content:flex-start;text-align:left;margin-bottom:6px"><div class="chat-avatar" style="width:54px;height:54px;font-size:20px;background:${avatarBg}">${(u.name||u.username)[0].toUpperCase()}</div><div style="flex:1;text-align:left"><div style="font-weight:600">${Utils.escapeHtml(u.name||u.username)}${u.is_premium?' <span style="color:var(--yellow)">⭐</span>':''}</div><div style="font-size:12px;color:var(--tx-muted)">@${Utils.escapeHtml(u.username)}</div></div></button>`;}).join('')||`<div style="color:var(--tx-muted);text-align:center;padding:20px">${t('noResults')}</div>`;}catch(e){results.innerHTML=`<div style="color:var(--red);text-align:center;padding:20px">${e.message}</div>`;}},
   showCreateGroup(){UI.showModal(`<h2>${t('createGroup')}</h2><div class="form-group"><label>${t('groupName')}</label><input type="text" id="newGroupName" placeholder="${lang==='ru'?'Название группы':'Group name'}"></div><div class="form-group"><label>${t('description')}</label><input type="text" id="newGroupDesc" placeholder="${lang==='ru'?'Описание (необязательно)':'Description (optional)'}"></div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button><button class="btn btn-primary" onclick="UI.createGroup()">${t('create')}</button></div>`);},
   createGroup(){const name=document.getElementById('newGroupName').value.trim();const desc=document.getElementById('newGroupDesc').value.trim();if(!name){UI.toast('error','Error',t('name'));return;}const chat={id:'g'+Date.now(),type:'group',name,topic:desc,members:[State.currentUser.id],lastMsg:'',time:Date.now(),unread:0,boosts:0,boostLevel:0,admin:State.currentUser.id};State.chats.unshift(chat);State.messages[chat.id]=[];UI.closeModal();UI.renderChats();UI.openChat(chat.id);UI.toast('success',t('chatCreated'),name);},
   showCreateChannel(){UI.showModal(`<h2>${t('createChannel')}</h2><div class="form-group"><label>${t('channelName')}</label><input type="text" id="newChannelName" placeholder="${lang==='ru'?'название-канала':'channel-name'}"></div><div class="form-group"><label>${t('description')}</label><input type="text" id="newChannelTopic" placeholder="${lang==='ru'?'Тема канала':'Channel topic'}"></div><div class="form-group"><label>${lang==='ru'?'Тип':'Type'}</label><select id="newChannelType"><option value="public">📢 ${t('public')}</option><option value="private">🔒 ${lang==='ru'?'Приватный':'Private'}</option></select></div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button><button class="btn btn-primary" onclick="UI.createChannel()">${t('create')}</button></div>`);},
@@ -963,7 +1111,7 @@ const UI={
   hideCtx(){document.getElementById('ctxMenu').classList.remove('show');},
   toggleMute(id){const c=State.chats.find(x=>x.id===id);if(c){c.muted=!c.muted;UI.renderChats();UI.toast('success',c.muted?'🔕':'🔔',c.name);}},
   deleteChat(id){State.chats=State.chats.filter(c=>c.id!==id);delete State.messages[id];if(State.currentChat===id)State.currentChat=null;UI.renderChats();if(State.currentChat)UI.openChat(State.currentChat);else document.getElementById('composer').style.display='none';UI.toast('success',t('delete'),'');},
-  showForwardModal(){const chats=State.chats.filter(c=>c.id!==State.currentChat);UI.showModal(`<h2>${t('forwardTo')}</h2><div style="display:flex;flex-direction:column;gap:6px;max-height:400px;overflow-y:auto">${chats.map(c=>{const avatarBg=Utils.avatarColor(c.name);return`<button class="btn btn-secondary" onclick="App.forwardTo('${c.id}')" style="justify-content:flex-start;text-align:left"><div class="chat-avatar" style="width:48px;height:48px;font-size:18px;background:${avatarBg}">${c.name[0].toUpperCase()}</div><div style="flex:1;text-align:left"><div style="font-weight:600">${Utils.escapeHtml(c.name)}</div><div style="font-size:12px;color:var(--tx-muted)">${c.type}</div></div></button>`;}).join('')||`<div style="color:var(--tx-muted);text-align:center;padding:20px">${t('noResults')}</div>`}</div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);},
+  showForwardModal(){const chats=State.chats.filter(c=>c.id!==State.currentChat);UI.showModal(`<h2>${t('forwardTo')}</h2><div style="display:flex;flex-direction:column;gap:6px;max-height:400px;overflow-y:auto">${chats.map(c=>{const avatarBg=Utils.avatarColor(c.name);return`<button class="btn btn-secondary" onclick="App.forwardTo('${c.id}')" style="justify-content:flex-start;text-align:left"><div class="chat-avatar" style="width:54px;height:54px;font-size:20px;background:${avatarBg}">${c.name[0].toUpperCase()}</div><div style="flex:1;text-align:left"><div style="font-weight:600">${Utils.escapeHtml(c.name)}</div><div style="font-size:12px;color:var(--tx-muted)">${c.type}</div></div></button>`;}).join('')||`<div style="color:var(--tx-muted);text-align:center;padding:20px">${t('noResults')}</div>`}</div><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);},
   showBoostModal(id){const c=State.chats.find(x=>x.id===id);if(!c)return;UI.showModal(`<h2>🚀 ${t('boost')}</h2><p class="subtitle">${t('boostDesc')}</p><div style="text-align:center;padding:20px;background:var(--bg);border-radius:var(--radius);margin-bottom:16px;border:1px solid var(--border)"><div style="font-size:48px;font-weight:800;color:var(--accent)">${c.boostLevel||0}</div><div style="color:var(--tx-muted);font-size:13px">${t('level')} · ${c.boosts||0} ${t('boosts')}</div></div><div class="boost-levels"><div class="boost-level ${(!c.boostLevel||c.boostLevel===1)?'active':''}"><div class="lvl">1</div><div class="name">Start</div></div><div class="boost-level ${c.boostLevel===2?'active':''}"><div class="lvl">2</div><div class="name">2 boosts</div></div><div class="boost-level ${c.boostLevel===3?'active':''}"><div class="lvl">3</div><div class="name">5 boosts</div></div></div><button class="btn btn-primary btn-block" onclick="UI.buyBoost('${id}')">Boost for 149₽</button><div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);},
   buyBoost(id){const c=State.chats.find(x=>x.id===id);if(c){c.boosts=(c.boosts||0)+1;c.boostLevel=Math.floor(c.boosts/2)+1;UI.toast('success','🚀 '+t('boosted'),`${t('level')} ${c.boostLevel}`);UI.closeModal();}},
   openPremium(){const themesHtml=`<div class="theme-options"><div class="theme-option ${document.documentElement.dataset.theme==='dark'?'active':''}" onclick="UI.setTheme('dark')"><div class="preview" style="background:linear-gradient(135deg,#0e1621,#17212b)"></div><div class="name">${t('dark')}</div>${State.currentUser.plus?'':'<div class="locked">✓ Free</div>'}</div><div class="theme-option ${document.documentElement.dataset.theme==='midnight'?'active':''}" onclick="UI.setTheme('midnight')"><div class="preview" style="background:linear-gradient(135deg,#0f0a1e,#1a1230)"></div><div class="name">${t('midnight')}</div>${State.currentUser.plus?'':'<div class="locked">🔒 Premium</div>'}</div><div class="theme-option ${document.documentElement.dataset.theme==='emerald'?'active':''}" onclick="UI.setTheme('emerald')"><div class="preview" style="background:linear-gradient(135deg,#0a1a16,#122820)"></div><div class="name">${t('emerald')}</div>${State.currentUser.plus?'':'<div class="locked">🔒 Premium</div>'}</div></div>`;UI.showModal(`<div class="premium-hero"><div class="icon">⭐</div><h3>Qlyxo Premium</h3><p>${t('plusDesc')}</p></div><div class="premium-features"><div class="premium-feature"><div class="icon">🎥</div><div class="text"><b>${t('quality')}</b><span>${t('hd')} ${State.currentUser.plus?'✓':'🔒'}</span></div></div><div class="premium-feature"><div class="icon">✨</div><div class="text"><b>${t('animated')}</b><span>${State.currentUser.plus?'✓':'🔒'}</span></div></div><div class="premium-feature"><div class="icon">🖼</div><div class="text"><b>${t('banners')}</b><span>${State.currentUser.plus?'✓':'🔒'}</span></div></div><div class="premium-feature"><div class="icon">🏷</div><div class="text"><b>${t('badges')}</b><span>${State.currentUser.plus?'✓':'🔒'}</span></div></div><div class="premium-feature"><div class="icon">🎨</div><div class="text"><b>${t('themes')}</b><span>${t('midnight')}, ${t('emerald')}</span></div></div></div>${themesHtml}${!State.currentUser.plus?`<button class="btn btn-primary btn-block" style="margin-top:16px" onclick="UI.buyPremium()">Subscribe for 299₽/mo</button>`:`<div style="text-align:center;color:var(--green);font-weight:600;padding:14px;background:var(--bg);border-radius:var(--radius);border:1px solid var(--green)">✓ Premium active</div>`}<div class="modal-actions"><button class="btn btn-secondary" onclick="UI.closeModal()">${t('cancel')}</button></div>`);},
@@ -1010,6 +1158,7 @@ document.addEventListener('click',(e)=>{const p=document.getElementById('emojiPi
             if(profile){
               State.currentUser={id:profile.id,name:profile.name||profile.username,username:profile.username,email:profile.email,avatar:null,banner:null,status:'online',statusText:'',bio:profile.bio||'',plus:profile.is_premium||false,sponsor:false,frame:null,effect:null,theme:'dark'};
               App.init();
+              Notifications.requestPermission();
             }else{localStorage.removeItem('qlyxo_session');}
           }catch(e){localStorage.removeItem('qlyxo_session');}
         }else{localStorage.removeItem('qlyxo_session');}
